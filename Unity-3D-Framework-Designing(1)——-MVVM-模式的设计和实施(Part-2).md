@@ -79,7 +79,7 @@ BindableProperty是一个很好的设计，它不仅可以用在ViewModel中，�
     }
 
 
-###进一步抽象
+### 进一步抽象 
 实际上对于ViewModel而言会有非常多的BindableProperty需要被绑定到UI控件中，从代码的可读性而言，如下代码是非常沉长和啰嗦的：
 
     if (oldVm != null)
@@ -112,7 +112,7 @@ BindableProperty是一个很好的设计，它不仅可以用在ViewModel中，�
 	} 
 最核心的代码就那么几步，详细代码可以查看源代码PropertyBinder的实现。
 
-###重构视图基类：UnityGuiView
+### 重构视图基类：UnityGuiView
 
 想象一下PropertyBinder应该放在哪儿。
 
@@ -167,5 +167,5 @@ BindableProperty是一个很好的设计，它不仅可以用在ViewModel中，�
         }
     }
 
-###小节
+### 小节
 这篇博客基本上是回顾了MVVM模式在Unity 3D上的实践，结合自己的开发经验，通过反射的技术可以有效减少沉长的代码。
