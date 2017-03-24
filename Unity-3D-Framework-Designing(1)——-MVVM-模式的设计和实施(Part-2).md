@@ -1,9 +1,7 @@
-Unity 3D Framework Designing(1)—— MVVM 模式的设计和实施(Part 2)
-
 ###MVVM回顾###
 
-> 经过上一篇文章的介绍，相信你对
-> MVVM的设计思想有所了解。MVVM的核心思想就是解耦，View与ViewModel应该感受不到彼此的存在。View只关心怎样渲染，而ViewModel只关心怎么处理逻辑，整个架构由数据进行驱动。不仅View与ViewModel彼此解耦，ViewModel与ViewModel之间也是解耦的。通过消息订阅-发布机制，解决了ViewModel之间的强依赖关系。
+> 经过上一篇文章的介绍，相信你对MVVM的设计思想有所了解。MVVM的核心思想就是解耦，View与ViewModel应该感受不到彼此的存在。
+>View只关心怎样渲染，而ViewModel只关心怎么处理逻辑，整个架构由数据进行驱动。不仅View与ViewModel彼此解耦，ViewModel与ViewModel之间 >也是解耦的。通过消息订阅-发布机制，解决了ViewModel之间的强依赖关系。
 
 先回顾一下我们已完成的功能，Framework中最核心就是**BindableProperty** 类，ViewModel 中所有需要被绑定到UI 控件的属性必须是一个BindableProperty 对象。它是一个职责非常单一的类，监听Value的数值是否发生变化，当变化时，触发OnValueChanged 事件，通知View 做出相应的更新。  
 
@@ -171,7 +169,3 @@ BindableProperty是一个很好的设计，它不仅可以用在ViewModel中，�
 
 ###小节###
 这篇博客基本上是回顾了MVVM模式在Unity 3D上的实践，结合自己的开发经验，通过反射的技术可以有效减少沉长的代码。
-源代码托管在Github上，[点击此了解](https://github.com/MEyes/uMVVM)
-你也可以从以下链接获取更多有关Unity 3D Framework的设计：
-[Unity 3D Framework Designing(1)—— MVVM 模式的设计和实施(Part 1)](http://www.cnblogs.com/OceanEyes/p/unity3d_framework_designing_get_started_with_mvvm_part1.html)
-Unity 3D Framework Designing(1)—— MVVM 模式的设计和实施(Part 2)
