@@ -263,7 +263,3 @@ Unity 3D 与 WPF/Sliverlight 不同，它没有提供类似的 Data Binding，�
 
 ### 小结 ###
 这是一个非常简单的 MVVM 框架，也证明了在 Unity 3D 中实现 MVVM 设计模式的可能性。
-源代码托管在Github上，[点击此了解](https://github.com/MEyes/uMVVM)
-你也可以从以下链接获取更多有关Unity 3D Framework的设计：
-[Unity 3D Framework Designing(1)—— MVVM 模式的设计和实施(Part 1)](http://www.cnblogs.com/OceanEyes/p/unity3d_framework_designing_get_started_with_mvvm_part1.html)
-[Unity 3D Framework Designing(1)—— MVVM 模式的设计和实施(Part 2)](http://www.cnblogs.com/OceanEyes/p/unity3d_framework_designing_get_started_with_mvvm_part2.html)
