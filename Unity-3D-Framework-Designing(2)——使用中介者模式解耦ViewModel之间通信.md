@@ -80,5 +80,5 @@ ViewModel A在自己状态改变时，Pulish状态改变的消息给中介者：
 
 ![](http://images.cnblogs.com/cnblogs_com/OceanEyes/836627/o_ezgif-1-5a71513439.gif)
 
-###小结###
+### 小结
 中介者模式常常用来协调相关的GUI组件，可以让对象之间传递的消息变得简单。但如果设计不当，中介者本身会变得过于复杂。
