@@ -49,8 +49,7 @@
 
  	public class FaceBoxViewModel:ViewModelBase
     {
-		//省略部分代码   
-    
+	//省略部分代码   
  	public delegate void OnBeginDragHandler();
         public OnBeginDragHandler OnBeginDrag;
         public delegate void OnDragHandler();
@@ -60,7 +59,7 @@
         public delegate void OnClickHandler();
         public OnClickHandler OnClick;
 
-		//省略部分代码
+	//省略部分代码
     }
 
 FaceBoxView不处理具体的逻辑，交由FaceBoxViewModel去实现：
