@@ -79,5 +79,7 @@
 
 ### 小节 ###
 本文为大家介绍怎样将组件化模式思想引入到Unity 3D中，在我的uMVVM框架中，组件化是核心，就像用户控件一样，随拿随走，它们保持高度独立，这样的好处是不会产生紧耦合。  
+
 还值得一提的是，其实Unity 3D本身的开发模式就是基于组件化开发的。只要创建一个MonoBehaviour组件然后附加到GameObject上就能正常运行。但需要注意的事，如果没有好的约束，一个GameObject上就会附加好多个MonoBehaviour,GameObject的子GameObject也会附加很多个MonoBehaviour，久而久之，整个层级结构会变得异常复杂和难以维护。  
+
 uMVVM的理念是只需要一个View，View是唯一的入口，并且View可以是非常复杂，里面维护了所有的SubView，所以换UI也好，换功能也罢，只要关注于对应的View即可。
