@@ -7,3 +7,7 @@
 
 [Unity 3D Framework Designing(3)——构建View和ViewModel的生命周期](https://github.com/MEyes/uMVVM/wiki/Unity-3D-Framework-Designing(3)%E2%80%94%E2%80%94%E6%9E%84%E5%BB%BAView%E5%92%8CViewModel%E7%9A%84%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F)
 
+[Unity 3D Framework Designing(4)——设计可复用的SubView和SubViewModel(Part 1)](https://github.com/MEyes/uMVVM/wiki/Unity-3D-Framework-Designing(4)%E2%80%94%E2%80%94%E8%AE%BE%E8%AE%A1%E5%8F%AF%E5%A4%8D%E7%94%A8%E7%9A%84SubView%E5%92%8CSubViewModel(Part-1))
+
+[Unity 3D Framework Designing(4)——设计可复用的SubView和SubViewModel(Part 2)](https://github.com/MEyes/uMVVM/wiki/Unity-3D-Framework-Designing(4)%E2%80%94%E2%80%94%E8%AE%BE%E8%AE%A1%E5%8F%AF%E5%A4%8D%E7%94%A8%E7%9A%84SubView%E5%92%8CSubViewModel(Part-2))
+
