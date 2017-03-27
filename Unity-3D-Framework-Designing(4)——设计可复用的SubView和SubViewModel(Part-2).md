@@ -1,4 +1,4 @@
-> 在我们设计和开发应用程序时，经常要用到控件。比如开发一个客户端WinForm应用程序时，微软就为我们提供了若干控件，这些控件为我们提供了可被定制的属性和事件。属性可以更改它的外观，比如背景色，标题等，而事件可以丰富控件的行为，比如最常见的**『按钮点击』**，谁也不能确定点击之后将发生什么事，是连接数据库呢还是弹出警告框，在不同的场景下，**『按钮点击』** 的行为往往呈现不一致。所以，与其举棋不定，还不如把处理委托给开发者，这就是**『OnClick』**事件。
+> 在我们设计和开发应用程序时，经常要用到控件。比如开发一个客户端WinForm应用程序时，微软就为我们提供了若干控件，这些控件为我们提供了可被定制的属性和事件。属性可以更改它的外观，比如背景色，标题等，而事件可以丰富控件的行为，比如最常见的 **『按钮点击』**，谁也不能确定点击之后将发生什么事，是连接数据库呢还是弹出警告框，在不同的场景下，**『按钮点击』** 的行为往往呈现不一致。所以，与其举棋不定，还不如把处理委托给开发者，这就是 **『OnClick』**事件。
 
 ### SubView 行为多变性 ###
 
@@ -43,7 +43,7 @@
 
 还是以FaceBox举例，那么从上面的分析得出结论，我们需要定义委托或者事件，那应该定义在FaceBoxView呢还是FaceBoxViewModel中呢？
 
-**还是那句话，View不处理具体的业务逻辑，View将请求交给ViewModel去处理。**
+** 还是那句话，View不处理具体的业务逻辑，View将请求交给ViewModel去处理。**
 
 故在FaceBoxViewModel中增加可被外界监听的委托或者事件，我以委托举例，实际上事件就是特殊的委托。
 
@@ -51,7 +51,7 @@
     {
 		//省略部分代码   
     
- 		public delegate void OnBeginDragHandler();
+ 	public delegate void OnBeginDragHandler();
         public OnBeginDragHandler OnBeginDrag;
         public delegate void OnDragHandler();
         public OnDragHandler OnDrag;
@@ -65,8 +65,8 @@
 
 FaceBoxView不处理具体的逻辑，交由FaceBoxViewModel去实现：
 
-	protected override void OnInitialize()
-    {
+       protected override void OnInitialize()
+       {
         //省略部分代码
 
         //监听事件
@@ -89,18 +89,18 @@ FaceBoxView不处理具体的逻辑，交由FaceBoxViewModel去实现：
         pointClickEntry.eventID = EventTriggerType.PointerClick;
         pointClickEntry.callback.AddListener(eventData => { OnClick(); });
         eventTrigger.triggers.Add(pointClickEntry);
-    }
+     }
 
-	private void OnClick()
-    {
+      private void OnClick()
+      {
         if (BindingContext.OnClick != null)
         {
             BindingContext.OnClick();
         }
-    }
+      }
 
 脑海里梳理一下请求的流程：FaceBoxView.PointClick->FaceBoxViewModel.OnClick()->委托给外部的某个Handler
 
 ### 小结 ###
 
-实际上**『委托』**这个概念非常重要，和具体的语言、平台无关。比如在iOS开发经常听到代理模式，顾名思义，将请求交给具体的处理者去处理。设计模式并不深奥，很多模式的理念都是相通的，不同的是对应语言下不同的表现形态，善于剖开现象看本质，很多都是相通的。
+实际上 **『委托』** 这个概念非常重要，和具体的语言、平台无关。比如在iOS开发经常听到代理模式，顾名思义，将请求交给具体的处理者去处理。设计模式并不深奥，很多模式的理念都是相通的，不同的是对应语言下不同的表现形态，善于剖开现象看本质，很多都是相通的。
