@@ -50,7 +50,7 @@
  	public class FaceBoxViewModel:ViewModelBase
     {
 	//省略部分代码   
- 	public delegate void OnBeginDragHandler();
+ 	   public delegate void OnBeginDragHandler();
         public OnBeginDragHandler OnBeginDrag;
         public delegate void OnDragHandler();
         public OnDragHandler OnDrag;
