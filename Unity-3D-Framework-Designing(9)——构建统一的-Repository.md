@@ -1,3 +1,5 @@
+#Unity 3D Repository Pattern #
+
 > 谈到 **『Repository』** 仓储模式，第一映像就是封装了对数据的访问和持久化。Repository 模式的理念核心是定义了一个规范，即接口『Interface』，在这个规范里面定义了访问以及持久化数据的行为。开发者只要对接口进行特定的实现就可以满足对不同存储介质的访问，比如存储在Database，File System，Cache等等。软件开发领域有非常多类似的想法，比如JDBC就是定义了一套规范，而具体的厂商MySql，Oracle根据此开发对应的驱动。
 
 ### Unity 3D中的Repository模式 ###
@@ -80,7 +82,8 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
 
     public class FileSystemRepository<T> : IRepository<T> where T:class,new()
     {
-		//...省略部分代码...
+		
+        //...省略部分代码...
 
         public void Insert(T instance)
         {
@@ -112,9 +115,9 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
     public class MemoryRepository<T> : IRepository<T> where T : class, new()
     {
         
-	//...省略部分代码...
+		//...省略部分代码...
 
-	private Dictionary<object, T> repository = new Dictionary<object, T>();
+		private Dictionary<object, T> repository = new Dictionary<object, T>();
 
         public MemoryRepository()
         {
@@ -156,8 +159,10 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
 
     public class DbRepository<T> : IRepository<T> where T : class, new()
     {
-        //...省略部分代码...
         private readonly SQLiteConnection _connection;
+
+		//...省略部分代码...
+
         public void Insert(T instance)
         {
             try
@@ -169,12 +174,14 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
                throw new Exception(e.ToString());
             }
         }
+
     }
 
 **定义RestRepository：以WebService的形式访问和持久化远程数据**
 
     public class RestRepository<T, R>:IRepository<T> where T : class, new() where R : class, new()
     {
+		//...省略部分代码...
 
         public void Insert(T instance)
         {
