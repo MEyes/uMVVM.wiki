@@ -61,6 +61,7 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
     public class PlayerPrefsRepository<T> : IRepository<T> where T : class, new()
     {
 	//...省略部分代码...
+
         public void Insert(T instance)
         {
             try
