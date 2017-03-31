@@ -102,10 +102,7 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
             {
                 throw new Exception(e.ToString());
             }
-            finally
-            {
-               
-            }
+
         }
 
     }
@@ -115,9 +112,9 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
     public class MemoryRepository<T> : IRepository<T> where T : class, new()
     {
         
-		//...省略部分代码...
+	//...省略部分代码...
 
-		private Dictionary<object, T> repository = new Dictionary<object, T>();
+	private Dictionary<object, T> repository = new Dictionary<object, T>();
 
         public MemoryRepository()
         {
@@ -159,12 +156,8 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
 
     public class DbRepository<T> : IRepository<T> where T : class, new()
     {
+        //...省略部分代码...
         private readonly SQLiteConnection _connection;
-        public void Delete(T instance)
-        {
-            throw new NotImplementedException();
-        }
-
         public void Insert(T instance)
         {
             try
@@ -175,16 +168,6 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
             {
                throw new Exception(e.ToString());
             }
-        }
-
-        public IEnumerable<T> Select(Func<T, bool> func)
-        {
-            throw new NotImplementedException();
-        }
-
-        public void Update(T instance)
-        {
-            throw new NotImplementedException();
         }
     }
 
@@ -201,4 +184,4 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
 
 ### 小结 ###
 
-Repository 模式是很常见的数据层技术，对于.NET 程序员来说就是DAL，而对于Java程序员而言就是DAO。我们扩展了不同的Repository 对象来实现对不同的介质进行访问和持久化，这也是今后对缓存的实现做准备。
+Repository 模式是很常见的数据层技术，对于.NET 程序员来说就是DAL，而对于Java程序员而言就是DAO。我们扩展了不同的Repository 对象来对不同的介质进行访问和持久化，这也是今后对缓存的实现做准备。
