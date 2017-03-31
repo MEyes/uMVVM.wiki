@@ -34,7 +34,7 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
 
     public class UnityResourcesRepository<T> : IRepository<T> where T : class, new()
     {
-		//...省略部分代码...
+	//...省略部分代码...
         public IEnumerable<T> Select(Func<T, bool> func)
         {
             List<T> items = new List<T>();
@@ -60,7 +60,7 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
 
     public class PlayerPrefsRepository<T> : IRepository<T> where T : class, new()
     {
-		//...省略部分代码...
+	//...省略部分代码...
         public void Insert(T instance)
         {
             try
@@ -115,9 +115,9 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
     public class MemoryRepository<T> : IRepository<T> where T : class, new()
     {
         
-		//...省略部分代码...
+	//...省略部分代码...
 
-		private Dictionary<object, T> repository = new Dictionary<object, T>();
+	private Dictionary<object, T> repository = new Dictionary<object, T>();
 
         public MemoryRepository()
         {
@@ -161,7 +161,7 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
     {
         private readonly SQLiteConnection _connection;
 
-		//...省略部分代码...
+	//...省略部分代码...
 
         public void Insert(T instance)
         {
@@ -181,7 +181,7 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
 
     public class RestRepository<T, R>:IRepository<T> where T : class, new() where R : class, new()
     {
-		//...省略部分代码...
+	//...省略部分代码...
 
         public void Insert(T instance)
         {
