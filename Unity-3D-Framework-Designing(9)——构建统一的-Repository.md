@@ -32,7 +32,7 @@ Repository的规范就是接口，这个接口功能很简单，封装了数据�
 
     public class UnityResourcesRepository<T> : IRepository<T> where T : class, new()
     {
-	//...省略部分代码...
+	  //...省略部分代码...
         public IEnumerable<T> Select(Func<T, bool> func)
         {
             List<T> items = new List<T>();
